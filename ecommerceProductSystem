@@ -9,7 +9,6 @@ class Product {
         return this.price - (this.price * discount / 100);
     }
     static compareProducts(p1, p2) {
-
         if (p1.price > p2.price) {
             console.log(
                 p1.productName + " is more expensive than " + p2.productName

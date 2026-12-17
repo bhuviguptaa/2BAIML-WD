@@ -42,8 +42,7 @@ fs.appendFile(
         else{
             console.log("Data appended successfully")
         }
-    }
-)
+})
 fs.readFile("std.txt", "utf-8", (err,data) => {
     if(err){
         console.log(err)
